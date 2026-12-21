@@ -1,102 +1,70 @@
-# 🌐 Tsion Mulugeta | Personal Portfolio
+# Personal Portfolio Website
 
-Welcome to my personal portfolio website! This project showcases my background, technical skills, academic journey, and projects as an Information Systems student and aspiring web developer.
+This is my personal portfolio website, created to introduce myself, share my skills, and showcase some of the projects I have worked on.
 
-## 👩‍💻 About Me
+I built this website as part of my journey in learning web development and improving my practical skills.
 
-Hello! I'm **Tsion Mulugeta**, a 3rd-year Information Systems student at **Wollo University**.
+## About Me
 
-I am passionate about web development, database design, and creating useful digital solutions. I enjoy learning new technologies and applying my knowledge to real-world projects.
+My name is Tsion Mulugeta. I am a third-year Information Systems student at Wollo University. I am interested in web development, database systems, and learning new technologies.
 
-## ✨ Features
+## Technologies Used
 
-- **Home:** Introduction and personal profile.
-- **About Me:** Background and interests.
-- **Skills:** Technical and personal skills.
-- **Projects:** Showcase of academic and personal projects.
-- **Education:** Academic background and relevant coursework.
-- **Contact:** Contact information and a message form.
-- **Dark Mode:** Switch between light and dark themes.
-- **Responsive Design:** Clean layout for different screen sizes.
+- HTML
+- CSS
+- JavaScript
 
-## 🛠️ Technologies Used
+## Features
 
-- HTML5 – Website structure
-- CSS3 – Styling and responsive design
-- JavaScript – Interactive functionality
+- Personal introduction
+- About me section
+- Skills section
+- Education background
+- Projects showcase
+- Contact section
+- Responsive website design
 
-## 📂 Project Structure
+## Project Files
 
 ```text
 personal-portifolio/
 │
-├── index.html       # Main HTML file
-├── styles.css       # Website styling
-├── script.js        # JavaScript functionality
-├── profile.jpg      # Profile picture
-└── README.md        # Project documentation
+├── index.html
+├── styles.css
+├── script.js
+├── profile.jpg
+└── README.md
 ```
 
-## 🚀 Projects
+## How to Run the Project
 
-### 1. Hospital Management System
-A database course project designed to manage patients, doctors, and appointments.
+1. Clone the repository:
 
-### 2. Library Management System
-A database project for managing books, borrowers, and return dates.
+```bash
+git clone https://github.com/tsionmulugeta97/personal-portifolio.git
+```
 
-### 3. Personal Portfolio Website
-A personal website developed using HTML, CSS, and JavaScript to showcase my skills, education, and projects.
+2. Open the project folder.
+3. Open `index.html` in your browser.
 
-## 🎓 Education
+That's it! You can now view the portfolio website.
 
-**Wollo University**
+## What I Learned
 
-- Department: Information Systems (IS)
-- Academic Level: 3rd Year
-- Relevant Coursework:
-  - Database Systems
-  - Web Development
-  - Programming
-  - Information Systems Analysis
+While working on this project, I practiced:
 
-## ⚙️ How to Run the Project
+- Building web pages with HTML.
+- Styling websites using CSS.
+- Adding interactive features with JavaScript.
+- Organizing project files.
+- Using Git and GitHub to manage my code.
 
-1. Clone this repository:
+## Contact
 
-   ```bash
-   git clone https://github.com/tsionmulugeta97/personal-portifolio.git
-   ```
+If you would like to connect with me, feel free to reach out.
 
-2. Open the project folder:
+- GitHub: [tsionmulugeta97](https://github.com/tsionmulugeta97)
+-Personal Website https://tsionmulugeta97.github.io/personal-portifolio/
+---
 
-   ```bash
-   cd personal-portifolio
-   ```
-
-3. Open `index.html` in your web browser.
-
-No additional installation is required.
-
-## 📬 Contact Me
-
-- **Email:** tsionmulugeta97@gmail.com
-- **Phone:** 0922094337
-- **Telegram:** [@ts12_12](https://t.me/ts12_12)
-
-## 🎯 Future Improvements
-
-- Add more real-world projects.
-- Improve website accessibility.
-- Add more interactive features.
-- Connect the contact form to an email service.
-
-## 📄 License
-
-This project is created for personal portfolio and educational purposes.
-
-my website https://tsionmulugeta97.github.io/personal-portifolio/
-
-⭐ Thank you for visiting my portfolio!
-
-**© 2026 Tsion Mulugeta. All Rights Reserved.**
+Thank you for checking out my project!
