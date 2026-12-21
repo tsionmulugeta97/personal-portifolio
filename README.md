@@ -1,4 +1,4 @@
-# Personal Portfolio Website
+# Tsion Mulugeta Portfolio Website
 
 This is my personal portfolio website, created to introduce myself, share my skills, and showcase some of the projects I have worked on.
 
